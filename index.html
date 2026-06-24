@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Background Changer </title>
+<style>
+h1{
+    color:lightgreen;
+}
+select{
+    padding:10px;
+}
+label{
+    color:lightgreen;
+}
+button{
+    padding:10px 15px;
+    background-color:goldenrod;
+    border-radius: 10px;
+    border:none;
+}
+    </style>
+</head>
+<body>  
+    <center>
+    <h1>  COLOR CHANGER</h1>
+    <label for="colorchanger"> Select Color: </label> 
+    <select id="colorchanger">
+        <option value=""> Default </option>
+        <option value="red"> red </option> 
+        <option value="blue"> blue </option> 
+        <option value="purple"> purple </option>
+    </select>
+    <button onclick="backgroundChange()"> Change Color</button>
+    </center>
+    <script>
+function backgroundChange(){
+    let selectedcolor = document.getElementById("colorchanger").value;
+     var body = document.body;
+
+     if(selectedcolor==="red"){
+    body.style.backgroundColor = "red"; 
+     }
+     else if(selectedcolor==="blue"){
+        body.style.backgroundColor = "blue";
+     }
+      else if(selectedcolor==="purple"){
+        body.style.backgroundColor = "purple";
+     }
+     else{
+        body.style.backgroundColor = "white"
+     }
+}
+        </script>
+</body>
+</html>
